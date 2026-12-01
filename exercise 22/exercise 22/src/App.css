@@ -1,0 +1,89 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f3f8;
+}
+
+.container {
+  width: 400px;
+  margin: 40px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 15px #00000015;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+label {
+  display: block;
+  margin: 15px 0 7px;
+  font-weight: bold;
+}
+
+input:not([type="checkbox"]),
+select {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #563de5;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 20px 0;
+}
+
+.checkbox input {
+  width: 17px;
+  height: 17px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #563de5;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #402bc0;
+}
+
+.result {
+  margin-top: 25px;
+  padding: 15px;
+  background: #f0efff;
+  border-radius: 7px;
+  overflow-wrap: anywhere;
+}
+
+.result h2 {
+  margin-bottom: 12px;
+}
+
+.result p {
+  margin: 8px 0;
+}
