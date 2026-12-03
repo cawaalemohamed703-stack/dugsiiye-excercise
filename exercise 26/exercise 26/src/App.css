@@ -1,0 +1,89 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f5f9;
+}
+
+.navbar {
+  background: white;
+  padding: 25px 32px 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.navbar h3 {
+  margin: 0 0 20px;
+  color: #333;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 25px;
+}
+
+button {
+  border: none;
+  padding: 13px 20px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  color: white;
+}
+
+.home-btn,
+.search-btn {
+  background: #3498db;
+}
+
+.create-btn {
+  background: white;
+  color: #333;
+}
+
+.logout-btn {
+  background: #d93636;
+}
+
+.container {
+  padding: 35px 32px;
+}
+
+.blog-card {
+  background: white;
+  padding: 40px 35px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px #ddd;
+}
+
+.blog-card label {
+  display: block;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.blog-card input {
+  width: 60%;
+  display: block;
+  padding: 13px;
+  font-size: 16px;
+  border: 2px solid #397ba5;
+  border-radius: 5px;
+  margin-bottom: 17px;
+}
+
+.search-btn {
+  width: 60%;
+}
+
+.post-list {
+  margin-top: 10px;
+}
+
+.post-list a {
+  color: #397ba5;
+  font-size: 16px;
+}
